@@ -1,0 +1,852 @@
+[
+  {
+    "id": "ansiedad7",
+    "t": "7 días para calmar la ansiedad",
+    "s": "Paz real para días pesados",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Soltar la preocupación",
+        "r": "PHP.4.6",
+        "p": "Escribí en un papel una sola cosa que hoy te quita el sueño y entregala en oración."
+      },
+      {
+        "d": 2,
+        "t": "Vivir un día a la vez",
+        "r": "MAT.6.34",
+        "p": "Concentrate en lo que sí depende de vos hoy sin adelantar problemas de la semana."
+      },
+      {
+        "d": 3,
+        "t": "Echar toda ansiedad sobre Él",
+        "r": "1PE.5.7",
+        "p": "Recordá una vez en que Dios te cuidó cuando pensabas que no podías."
+      },
+      {
+        "d": 4,
+        "t": "Consuelo en la mente inquieta",
+        "r": "PSA.94.19",
+        "p": "Cambiá un pensamiento de miedo por una verdad bíblica leída en voz alta."
+      },
+      {
+        "d": 5,
+        "t": "El regalo de su paz",
+        "r": "JHN.14.27",
+        "p": "Tomate cinco minutos de silencio sin celular antes de dormir."
+      },
+      {
+        "d": 6,
+        "t": "El buen pastor a tu lado",
+        "r": "PSA.23.1",
+        "p": "Leé el Salmo 23 despacio y elegí la frase que más necesitás hoy."
+      },
+      {
+        "d": 7,
+        "t": "Mente firme en Él",
+        "r": "ISA.26.3",
+        "p": "Agradecé tres cosas concretas que sostuvieron tu semana."
+      }
+    ]
+  },
+  {
+    "id": "oracion7",
+    "t": "7 días para renovar tu oración",
+    "s": "Hablar con Dios con sinceridad",
+    "dias": [
+      {
+        "d": 1,
+        "t": "En lo secreto",
+        "r": "MAT.6.6",
+        "p": "Buscá un rincón tranquilo de 10 minutos hoy sin distracciones."
+      },
+      {
+        "d": 2,
+        "t": "El modelo del Padre Nuestro",
+        "r": "MAT.6.9",
+        "p": "Orá despacio cada frase del Padre Nuestro con tus propias palabras."
+      },
+      {
+        "d": 3,
+        "t": "Derramar el corazón",
+        "r": "PSA.62.8",
+        "p": "Contale a Dios exactamente cómo te sentís hoy, sin adornos."
+      },
+      {
+        "d": 4,
+        "t": "Clamar y esperar",
+        "r": "JER.33.3",
+        "p": "Anotá un pedido grande en tu Diario de oración."
+      },
+      {
+        "d": 5,
+        "t": "El Espíritu nos ayuda",
+        "r": "ROM.8.26",
+        "p": "Si hoy no te salen palabras, quedate unos minutos en silencio confiado."
+      },
+      {
+        "d": 6,
+        "t": "Orar sin cesar",
+        "r": "1TH.5.17",
+        "p": "Hacé tres oraciones breves de diez segundos en medio de tu rutina."
+      },
+      {
+        "d": 7,
+        "t": "Orar por otros",
+        "r": "EPH.6.18",
+        "p": "Escribile a alguien cercano para decirle que hoy estás orando por él."
+      }
+    ]
+  },
+  {
+    "id": "jesus14",
+    "t": "14 días conociendo a Jesús",
+    "s": "Un recorrido cercano por su vida",
+    "dias": [
+      {
+        "d": 1,
+        "t": "El Verbo hecho carne",
+        "r": "JHN.1.14",
+        "p": "¿Qué significa para vos que Dios haya querido habitar entre nosotros?"
+      },
+      {
+        "d": 2,
+        "t": "El nacimiento humilde",
+        "r": "LUK.2.11",
+        "p": "Notá la sencillez con la que llegó el Salvador."
+      },
+      {
+        "d": 3,
+        "t": "Bautismo y comienzo",
+        "r": "MRK.1.9",
+        "p": "La identidad de Jesús nace del amor del Padre antes de su primer milagro."
+      },
+      {
+        "d": 4,
+        "t": "Llamado a seguirlo",
+        "r": "MAT.4.19",
+        "p": "¿Qué pequeño paso significa seguir a Jesús hoy en tu vida?"
+      },
+      {
+        "d": 5,
+        "t": "Las Bienaventuranzas",
+        "r": "MAT.5.3",
+        "p": "Elegí una bienaventuranza que desafíe tu forma normal de pensar."
+      },
+      {
+        "d": 6,
+        "t": "Señor de la tormenta",
+        "r": "MRK.4.39",
+        "p": "¿Qué viento fuerte necesitás entregarle hoy?"
+      },
+      {
+        "d": 7,
+        "t": "El buen samaritano",
+        "r": "LUK.10.33",
+        "p": "¿Quién cerca tuyo necesita un gesto concreto de cuidado esta semana?"
+      },
+      {
+        "d": 8,
+        "t": "Cinco panes y dos peces",
+        "r": "JHN.6.11",
+        "p": "Poné tus recursos limitados a disposición de Dios hoy."
+      },
+      {
+        "d": 9,
+        "t": "El hijo pródigo",
+        "r": "LUK.15.20",
+        "p": "Dejate asombrar por un Padre que sale corriendo a abrazar."
+      },
+      {
+        "d": 10,
+        "t": "Zaqueo transformado",
+        "r": "LUK.19.8",
+        "p": "La gracia siempre genera cambios prácticos y visibles."
+      },
+      {
+        "d": 11,
+        "t": "El amor que sirve",
+        "r": "JHN.13.14",
+        "p": "Hacé un servicio humilde hoy sin buscar que nadie lo note."
+      },
+      {
+        "d": 12,
+        "t": "En Getsemaní",
+        "r": "MAT.26.39",
+        "p": "¿Qué te cuesta hoy rendir a la voluntad de Dios?"
+      },
+      {
+        "d": 13,
+        "t": "La cruz",
+        "r": "JHN.19.30",
+        "p": "Recordá que el precio de tu perdón ya fue pagado."
+      },
+      {
+        "d": 14,
+        "t": "La resurrección",
+        "r": "JHN.20.18",
+        "p": "Compartí con alguien por qué la esperanza de Cristo está viva."
+      }
+    ]
+  },
+  {
+    "id": "salmos13",
+    "t": "13 días en Salmos esenciales",
+    "s": "Canciones para cada etapa del alma",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Dos caminos",
+        "r": "PSA.1.1",
+        "p": "Elegí una idea bíblica para meditar hoy en lugar de scrollear."
+      },
+      {
+        "d": 2,
+        "t": "La creación habla",
+        "r": "PSA.19.1",
+        "p": "Salí unos minutos a mirar el cielo y agradecé al Creador."
+      },
+      {
+        "d": 3,
+        "t": "Nada me faltará",
+        "r": "PSA.23.1",
+        "p": "Memorizá el primer versículo del Salmo 23."
+      },
+      {
+        "d": 4,
+        "t": "Luz y salvación",
+        "r": "PSA.27.1",
+        "p": "¿De qué miedo te libera saber que Dios es tu luz?"
+      },
+      {
+        "d": 5,
+        "t": "Del llanto a la alegría",
+        "r": "PSA.30.5",
+        "p": "Recordá que las noches difíciles tienen un amanecer."
+      },
+      {
+        "d": 6,
+        "t": "Cercano al quebrantado",
+        "r": "PSA.34.18",
+        "p": "Si hoy dolés, permitite descansar en su cercanía."
+      },
+      {
+        "d": 7,
+        "t": "Castillo fuerte",
+        "r": "PSA.46.1",
+        "p": "Practicá estar quieto sabiendo que Dios es Dios."
+      },
+      {
+        "d": 8,
+        "t": "Corazón limpio",
+        "r": "PSA.51.10",
+        "p": "Pedí con sinceridad un corazón renovado."
+      },
+      {
+        "d": 9,
+        "t": "Refugio seguro",
+        "r": "PSA.62.1",
+        "p": "Descansá de resolverlo todo solo."
+      },
+      {
+        "d": 10,
+        "t": "Bajo sus alas",
+        "r": "PSA.91.1",
+        "p": "Leé el Salmo 91 antes de terminar el día."
+      },
+      {
+        "d": 11,
+        "t": "No olvides sus beneficios",
+        "r": "PSA.103.2",
+        "p": "Anotá cinco bendiciones de este mes."
+      },
+      {
+        "d": 12,
+        "t": "De dónde viene mi socorro",
+        "r": "PSA.121.1",
+        "p": "Recordá quién no se duerme cuidándote."
+      },
+      {
+        "d": 13,
+        "t": "Me conoces por completo",
+        "r": "PSA.139.1",
+        "p": "Agradecé ser conocido y amado tal como sos."
+      }
+    ]
+  },
+  {
+    "id": "juan21",
+    "t": "21 días en el Evangelio de Juan",
+    "s": "Un capítulo por día para crecer en fe",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Juan capítulo 1",
+        "r": "JHN.1.1",
+        "p": "Leé Juan 1 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 2,
+        "t": "Juan capítulo 2",
+        "r": "JHN.2.1",
+        "p": "Leé Juan 2 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 3,
+        "t": "Juan capítulo 3",
+        "r": "JHN.3.1",
+        "p": "Leé Juan 3 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 4,
+        "t": "Juan capítulo 4",
+        "r": "JHN.4.1",
+        "p": "Leé Juan 4 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 5,
+        "t": "Juan capítulo 5",
+        "r": "JHN.5.1",
+        "p": "Leé Juan 5 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 6,
+        "t": "Juan capítulo 6",
+        "r": "JHN.6.1",
+        "p": "Leé Juan 6 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 7,
+        "t": "Juan capítulo 7",
+        "r": "JHN.7.1",
+        "p": "Leé Juan 7 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 8,
+        "t": "Juan capítulo 8",
+        "r": "JHN.8.1",
+        "p": "Leé Juan 8 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 9,
+        "t": "Juan capítulo 9",
+        "r": "JHN.9.1",
+        "p": "Leé Juan 9 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 10,
+        "t": "Juan capítulo 10",
+        "r": "JHN.10.1",
+        "p": "Leé Juan 10 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 11,
+        "t": "Juan capítulo 11",
+        "r": "JHN.11.1",
+        "p": "Leé Juan 11 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 12,
+        "t": "Juan capítulo 12",
+        "r": "JHN.12.1",
+        "p": "Leé Juan 12 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 13,
+        "t": "Juan capítulo 13",
+        "r": "JHN.13.1",
+        "p": "Leé Juan 13 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 14,
+        "t": "Juan capítulo 14",
+        "r": "JHN.14.1",
+        "p": "Leé Juan 14 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 15,
+        "t": "Juan capítulo 15",
+        "r": "JHN.15.1",
+        "p": "Leé Juan 15 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 16,
+        "t": "Juan capítulo 16",
+        "r": "JHN.16.1",
+        "p": "Leé Juan 16 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 17,
+        "t": "Juan capítulo 17",
+        "r": "JHN.17.1",
+        "p": "Leé Juan 17 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 18,
+        "t": "Juan capítulo 18",
+        "r": "JHN.18.1",
+        "p": "Leé Juan 18 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 19,
+        "t": "Juan capítulo 19",
+        "r": "JHN.19.1",
+        "p": "Leé Juan 19 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 20,
+        "t": "Juan capítulo 20",
+        "r": "JHN.20.1",
+        "p": "Leé Juan 20 y anotá un versículo que te llame la atención."
+      },
+      {
+        "d": 21,
+        "t": "Juan capítulo 21",
+        "r": "JHN.21.1",
+        "p": "Leé Juan 21 y anotá un versículo que te llame la atención."
+      }
+    ]
+  },
+  {
+    "id": "proverbios30",
+    "t": "30 días de sabiduría en Proverbios",
+    "s": "Consejos prácticos para la vida diaria",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Proverbios capítulo 1",
+        "r": "PRO.1.1",
+        "p": "Leé Proverbios 1 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 2,
+        "t": "Proverbios capítulo 2",
+        "r": "PRO.2.1",
+        "p": "Leé Proverbios 2 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 3,
+        "t": "Proverbios capítulo 3",
+        "r": "PRO.3.1",
+        "p": "Leé Proverbios 3 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 4,
+        "t": "Proverbios capítulo 4",
+        "r": "PRO.4.1",
+        "p": "Leé Proverbios 4 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 5,
+        "t": "Proverbios capítulo 5",
+        "r": "PRO.5.1",
+        "p": "Leé Proverbios 5 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 6,
+        "t": "Proverbios capítulo 6",
+        "r": "PRO.6.1",
+        "p": "Leé Proverbios 6 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 7,
+        "t": "Proverbios capítulo 7",
+        "r": "PRO.7.1",
+        "p": "Leé Proverbios 7 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 8,
+        "t": "Proverbios capítulo 8",
+        "r": "PRO.8.1",
+        "p": "Leé Proverbios 8 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 9,
+        "t": "Proverbios capítulo 9",
+        "r": "PRO.9.1",
+        "p": "Leé Proverbios 9 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 10,
+        "t": "Proverbios capítulo 10",
+        "r": "PRO.10.1",
+        "p": "Leé Proverbios 10 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 11,
+        "t": "Proverbios capítulo 11",
+        "r": "PRO.11.1",
+        "p": "Leé Proverbios 11 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 12,
+        "t": "Proverbios capítulo 12",
+        "r": "PRO.12.1",
+        "p": "Leé Proverbios 12 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 13,
+        "t": "Proverbios capítulo 13",
+        "r": "PRO.13.1",
+        "p": "Leé Proverbios 13 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 14,
+        "t": "Proverbios capítulo 14",
+        "r": "PRO.14.1",
+        "p": "Leé Proverbios 14 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 15,
+        "t": "Proverbios capítulo 15",
+        "r": "PRO.15.1",
+        "p": "Leé Proverbios 15 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 16,
+        "t": "Proverbios capítulo 16",
+        "r": "PRO.16.1",
+        "p": "Leé Proverbios 16 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 17,
+        "t": "Proverbios capítulo 17",
+        "r": "PRO.17.1",
+        "p": "Leé Proverbios 17 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 18,
+        "t": "Proverbios capítulo 18",
+        "r": "PRO.18.1",
+        "p": "Leé Proverbios 18 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 19,
+        "t": "Proverbios capítulo 19",
+        "r": "PRO.19.1",
+        "p": "Leé Proverbios 19 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 20,
+        "t": "Proverbios capítulo 20",
+        "r": "PRO.20.1",
+        "p": "Leé Proverbios 20 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 21,
+        "t": "Proverbios capítulo 21",
+        "r": "PRO.21.1",
+        "p": "Leé Proverbios 21 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 22,
+        "t": "Proverbios capítulo 22",
+        "r": "PRO.22.1",
+        "p": "Leé Proverbios 22 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 23,
+        "t": "Proverbios capítulo 23",
+        "r": "PRO.23.1",
+        "p": "Leé Proverbios 23 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 24,
+        "t": "Proverbios capítulo 24",
+        "r": "PRO.24.1",
+        "p": "Leé Proverbios 24 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 25,
+        "t": "Proverbios capítulo 25",
+        "r": "PRO.25.1",
+        "p": "Leé Proverbios 25 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 26,
+        "t": "Proverbios capítulo 26",
+        "r": "PRO.26.1",
+        "p": "Leé Proverbios 26 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 27,
+        "t": "Proverbios capítulo 27",
+        "r": "PRO.27.1",
+        "p": "Leé Proverbios 27 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 28,
+        "t": "Proverbios capítulo 28",
+        "r": "PRO.28.1",
+        "p": "Leé Proverbios 28 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 29,
+        "t": "Proverbios capítulo 29",
+        "r": "PRO.29.1",
+        "p": "Leé Proverbios 29 y elegí un solo consejo para aplicar hoy."
+      },
+      {
+        "d": 30,
+        "t": "Proverbios capítulo 30",
+        "r": "PRO.30.1",
+        "p": "Leé Proverbios 30 y elegí un solo consejo para aplicar hoy."
+      }
+    ]
+  },
+  {
+    "id": "salmos_noche7",
+    "t": "7 noches en los Salmos",
+    "s": "Lectura tranquila para cerrar el día en paz",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Dormir en paz",
+        "r": "PSA.4.8",
+        "p": "Antes de cerrar los ojos, entregale a Dios una preocupación del día y descansá."
+      },
+      {
+        "d": 2,
+        "t": "El Pastor que cuida",
+        "r": "PSA.23.1",
+        "p": "Repetí despacio: El Señor es mi pastor; nada me faltará en esta etapa."
+      },
+      {
+        "d": 3,
+        "t": "Luz en la oscuridad",
+        "r": "PSA.27.1",
+        "p": "Agradecé por una forma concreta en que Dios te cuidó hoy."
+      },
+      {
+        "d": 4,
+        "t": "Refugio cercano",
+        "r": "PSA.46.1",
+        "p": "Soltá lo que no salió perfecto hoy; mañana empieza con misericordia nueva."
+      },
+      {
+        "d": 5,
+        "t": "Bajo sus alas",
+        "r": "PSA.91.1",
+        "p": "Respirá lento tres veces y descansá bajo la protección fiel del Señor."
+      },
+      {
+        "d": 6,
+        "t": "Siempre presente",
+        "r": "PSA.121.3",
+        "p": "El que guarda tu vida no se adormece; podés dormir con el corazón tranquilo."
+      },
+      {
+        "d": 7,
+        "t": "Conocido y amado",
+        "r": "PSA.139.1",
+        "p": "Cerrá la semana dando gracias porque Dios te conoce por completo y te ama."
+      }
+    ]
+  },
+  {
+    "id": "hechos10",
+    "t": "10 días en los Hechos",
+    "s": "El nacimiento y avance de la primera iglesia",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Promesa del Espíritu",
+        "r": "ACT.1.8",
+        "p": "Pedile a Dios valentía concreta para ser luz hoy en tu entorno."
+      },
+      {
+        "d": 2,
+        "t": "Día de Pentecostés",
+        "r": "ACT.2.4",
+        "p": "Agradecé por la obra activa del Espíritu en tu vida."
+      },
+      {
+        "d": 3,
+        "t": "Una comunidad unida",
+        "r": "ACT.2.42",
+        "p": "Buscá compartir tiempo real con alguien de tu comunidad esta semana."
+      },
+      {
+        "d": 4,
+        "t": "Firmeza ante la presión",
+        "r": "ACT.4.12",
+        "p": "Recordá qué verdades sostienen tu fe cuando hay oposición."
+      },
+      {
+        "d": 5,
+        "t": "El testimonio de Esteban",
+        "r": "ACT.7.59",
+        "p": "Elegí responder con calma a una crítica o tensión."
+      },
+      {
+        "d": 6,
+        "t": "El encuentro con Saulo",
+        "r": "ACT.9.6",
+        "p": "Preguntale a Dios qué paso siguiente te pide hoy."
+      },
+      {
+        "d": 7,
+        "t": "Puertas abiertas a todos",
+        "r": "ACT.10.34",
+        "p": "Dejá de lado un prejuicio hacia alguien distinto a vos."
+      },
+      {
+        "d": 8,
+        "t": "Oración constante",
+        "r": "ACT.12.5",
+        "p": "Orá hoy con persistencia por alguien que atraviesa una prueba."
+      },
+      {
+        "d": 9,
+        "t": "Cantar en la noche",
+        "r": "ACT.16.25",
+        "p": "Escuchá un salmo o canción de fe en medio de una dificultad."
+      },
+      {
+        "d": 10,
+        "t": "El mensaje en Atenas",
+        "r": "ACT.17.27",
+        "p": "Conversá con respeto sobre Dios si surge la oportunidad."
+      }
+    ]
+  },
+  {
+    "id": "santiago7",
+    "t": "7 días de fe práctica en Santiago",
+    "s": "Sabiduría para las decisiones y palabras diarias",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Pedir sabiduría",
+        "r": "JAS.1.5",
+        "p": "Presentá en oración una decisión pendiente antes de actuar."
+      },
+      {
+        "d": 2,
+        "t": "Escuchar más, hablar menos",
+        "r": "JAS.1.19",
+        "p": "En tu próxima conversación difícil, escuchá todo antes de responder."
+      },
+      {
+        "d": 3,
+        "t": "Poner en práctica la Palabra",
+        "r": "JAS.1.22",
+        "p": "Elegí una enseñanza concreta de la Biblia para vivir hoy."
+      },
+      {
+        "d": 4,
+        "t": "Fe visible en acciones",
+        "r": "JAS.2.17",
+        "p": "Hacé un favor concreto sin esperar reconocimiento."
+      },
+      {
+        "d": 5,
+        "t": "Cuidar lo que decimos",
+        "r": "JAS.3.10",
+        "p": "Evitá una queja o crítica hoy y decí una palabra que edifique."
+      },
+      {
+        "d": 6,
+        "t": "Humildad que levanta",
+        "r": "JAS.4.10",
+        "p": "Reconocé un error sin excusas si corresponde."
+      },
+      {
+        "d": 7,
+        "t": "Orar con confianza",
+        "r": "JAS.5.16",
+        "p": "Compartí un motivo de oración con un amigo de confianza."
+      }
+    ]
+  },
+  {
+    "id": "filipenses14",
+    "t": "14 días de gozo y firmeza",
+    "s": "Recorrido por las cartas de ánimo de Pablo",
+    "dias": [
+      {
+        "d": 1,
+        "t": "Dios termina lo que empieza",
+        "r": "PHP.1.6",
+        "p": "Soltá la impaciencia con tus propios procesos de cambio."
+      },
+      {
+        "d": 2,
+        "t": "Vivir con propósito",
+        "r": "PHP.1.21",
+        "p": "Definí una prioridad sana para esta semana."
+      },
+      {
+        "d": 3,
+        "t": "El ejemplo de humildad",
+        "r": "PHP.2.3",
+        "p": "Priorizá hoy una necesidad de alguien cercano."
+      },
+      {
+        "d": 4,
+        "t": "Luz en medio de la oscuridad",
+        "r": "PHP.2.15",
+        "p": "Mantené la calma y la honestidad en tu trabajo o estudio."
+      },
+      {
+        "d": 5,
+        "t": "Mirar hacia adelante",
+        "r": "PHP.3.13",
+        "p": "Anotá qué error viejo necesitás dejar atrás hoy."
+      },
+      {
+        "d": 6,
+        "t": "Cambiar ansiedad por oración",
+        "r": "PHP.4.6",
+        "p": "Convertí tu preocupación principal en tres frases de oración."
+      },
+      {
+        "d": 7,
+        "t": "Cuidar los pensamientos",
+        "r": "PHP.4.8",
+        "p": "Frená un pensamiento catastrófico y reemplazalo por un hecho real."
+      },
+      {
+        "d": 8,
+        "t": "Contentamiento verdadero",
+        "r": "PHP.4.13",
+        "p": "Agradecé tres cosas simples que ya tenés hoy."
+      },
+      {
+        "d": 9,
+        "t": "La paz como guía",
+        "r": "COL.3.15",
+        "p": "Revisá si una elección reciente te trae paz genuina."
+      },
+      {
+        "d": 10,
+        "t": "Hacer todo de corazón",
+        "r": "COL.3.23",
+        "p": "Encará tu tarea menos agradable de hoy con buena actitud."
+      },
+      {
+        "d": 11,
+        "t": "Renovar el ánimo",
+        "r": "ROM.12.12",
+        "p": "Buscá un motivo de esperanza en medio de la rutina."
+      },
+      {
+        "d": 12,
+        "t": "Gracia en la debilidad",
+        "r": "2CO.12.9",
+        "p": "Admití hoy un límite humano sin culparte."
+      },
+      {
+        "d": 13,
+        "t": "Animar a otros",
+        "r": "1TH.5.11",
+        "p": "Mandale un mensaje breve de aliento a alguien."
+      },
+      {
+        "d": 14,
+        "t": "Guardar la fe",
+        "r": "2TI.4.7",
+        "p": "Agradecé por lo que aprendiste en estos catorce días."
+      }
+    ]
+  }
+]

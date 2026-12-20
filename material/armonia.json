@@ -1,0 +1,394 @@
+[
+  {
+    "e": "Nacimiento de Jesús",
+    "MAT": "MAT.1.18",
+    "MRK": "",
+    "LUK": "LUK.2.1",
+    "JHN": ""
+  },
+  {
+    "e": "Visita de los magos y huida a Egipto",
+    "MAT": "MAT.2.1",
+    "MRK": "",
+    "LUK": "",
+    "JHN": ""
+  },
+  {
+    "e": "Jesús niño en el templo",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.2.41",
+    "JHN": ""
+  },
+  {
+    "e": "Ministerio de Juan el Bautista",
+    "MAT": "MAT.3.1",
+    "MRK": "MRK.1.1",
+    "LUK": "LUK.3.1",
+    "JHN": "JHN.1.19"
+  },
+  {
+    "e": "Bautismo de Jesús",
+    "MAT": "MAT.3.13",
+    "MRK": "MRK.1.9",
+    "LUK": "LUK.3.21",
+    "JHN": "JHN.1.29"
+  },
+  {
+    "e": "Tentación en el desierto",
+    "MAT": "MAT.4.1",
+    "MRK": "MRK.1.12",
+    "LUK": "LUK.4.1",
+    "JHN": ""
+  },
+  {
+    "e": "Primeros discípulos llamados",
+    "MAT": "MAT.4.18",
+    "MRK": "MRK.1.16",
+    "LUK": "LUK.5.1",
+    "JHN": "JHN.1.35"
+  },
+  {
+    "e": "Bodas de Caná",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.2.1"
+  },
+  {
+    "e": "Conversación con Nicodemo",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.3.1"
+  },
+  {
+    "e": "La mujer samaritana",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.4.1"
+  },
+  {
+    "e": "Mensaje del Monte y Bienaventuranzas",
+    "MAT": "MAT.5.1",
+    "MRK": "",
+    "LUK": "LUK.6.20",
+    "JHN": ""
+  },
+  {
+    "e": "El Padre Nuestro",
+    "MAT": "MAT.6.9",
+    "MRK": "",
+    "LUK": "LUK.11.1",
+    "JHN": ""
+  },
+  {
+    "e": "Jesús calma la tormenta",
+    "MAT": "MAT.8.23",
+    "MRK": "MRK.4.35",
+    "LUK": "LUK.8.22",
+    "JHN": ""
+  },
+  {
+    "e": "Alimentación de los cinco mil",
+    "MAT": "MAT.14.13",
+    "MRK": "MRK.6.30",
+    "LUK": "LUK.9.10",
+    "JHN": "JHN.6.1"
+  },
+  {
+    "e": "Jesús camina sobre el mar",
+    "MAT": "MAT.14.22",
+    "MRK": "MRK.6.45",
+    "LUK": "",
+    "JHN": "JHN.6.16"
+  },
+  {
+    "e": "Confesión de Pedro",
+    "MAT": "MAT.16.13",
+    "MRK": "MRK.8.27",
+    "LUK": "LUK.9.18",
+    "JHN": "JHN.6.68"
+  },
+  {
+    "e": "La Transfiguración",
+    "MAT": "MAT.17.1",
+    "MRK": "MRK.9.2",
+    "LUK": "LUK.9.28",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola del buen samaritano",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.10.25",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola del hijo pródigo",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.15.11",
+    "JHN": ""
+  },
+  {
+    "e": "Resurrección de Lázaro",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.11.1"
+  },
+  {
+    "e": "Entrada triunfal en Jerusalén",
+    "MAT": "MAT.21.1",
+    "MRK": "MRK.11.1",
+    "LUK": "LUK.19.28",
+    "JHN": "JHN.12.12"
+  },
+  {
+    "e": "La Última Cena",
+    "MAT": "MAT.26.20",
+    "MRK": "MRK.14.17",
+    "LUK": "LUK.22.14",
+    "JHN": "JHN.13.1"
+  },
+  {
+    "e": "Oración en Getsemaní y arresto",
+    "MAT": "MAT.26.36",
+    "MRK": "MRK.14.32",
+    "LUK": "LUK.22.39",
+    "JHN": "JHN.18.1"
+  },
+  {
+    "e": "Crucifixión y muerte",
+    "MAT": "MAT.27.32",
+    "MRK": "MRK.15.21",
+    "LUK": "LUK.23.26",
+    "JHN": "JHN.19.16"
+  },
+  {
+    "e": "Tumba vacía y resurrección",
+    "MAT": "MAT.28.1",
+    "MRK": "MRK.16.1",
+    "LUK": "LUK.24.1",
+    "JHN": "JHN.20.1"
+  },
+  {
+    "e": "La Gran Comisión y ascensión",
+    "MAT": "MAT.28.16",
+    "MRK": "MRK.16.15",
+    "LUK": "LUK.24.44",
+    "JHN": "JHN.21.15"
+  },
+  {
+    "e": "Nicodemo visita a Jesús de noche",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.3.1"
+  },
+  {
+    "e": "La mujer samaritana junto al pozo",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.4.1"
+  },
+  {
+    "e": "Sanidad del paralítico en Betesda",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.5.1"
+  },
+  {
+    "e": "Jesús calma la tempestad",
+    "MAT": "MAT.8.23",
+    "MRK": "MRK.4.35",
+    "LUK": "LUK.8.22",
+    "JHN": ""
+  },
+  {
+    "e": "El endemoniado gadareno",
+    "MAT": "MAT.8.28",
+    "MRK": "MRK.5.1",
+    "LUK": "LUK.8.26",
+    "JHN": ""
+  },
+  {
+    "e": "La hija de Jairo y la mujer del manto",
+    "MAT": "MAT.9.18",
+    "MRK": "MRK.5.21",
+    "LUK": "LUK.8.40",
+    "JHN": ""
+  },
+  {
+    "e": "Alimentación de los cuatro mil",
+    "MAT": "MAT.15.32",
+    "MRK": "MRK.8.1",
+    "LUK": "",
+    "JHN": ""
+  },
+  {
+    "e": "Sanidad del ciego de nacimiento",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.9.1"
+  },
+  {
+    "e": "Jesús en casa de Marta y María",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.10.38",
+    "JHN": ""
+  },
+  {
+    "e": "Encuentro con Zaqueo en Jericó",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.19.1",
+    "JHN": ""
+  },
+  {
+    "e": "La viuda y las dos blancas",
+    "MAT": "",
+    "MRK": "MRK.12.41",
+    "LUK": "LUK.21.1",
+    "JHN": ""
+  },
+  {
+    "e": "El lavatorio de los pies",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.13.1"
+  },
+  {
+    "e": "Oración sacerdotal de Jesús",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.17.1"
+  },
+  {
+    "e": "Los discípulos camino a Emaús",
+    "MAT": "",
+    "MRK": "MRK.16.12",
+    "LUK": "LUK.24.13",
+    "JHN": ""
+  },
+  {
+    "e": "Aparición a Tomás",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.20.24"
+  },
+  {
+    "e": "Restauración de Pedro junto al mar",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "",
+    "JHN": "JHN.21.15"
+  },
+  {
+    "e": "Anunciación a María",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.1.26",
+    "JHN": ""
+  },
+  {
+    "e": "Nacimiento de Juan el Bautista",
+    "MAT": "",
+    "MRK": "",
+    "LUK": "LUK.1.57",
+    "JHN": ""
+  },
+  {
+    "e": "Llamamiento de Mateo (Leví)",
+    "MAT": "MAT.9.9",
+    "MRK": "MRK.2.13",
+    "LUK": "LUK.5.27",
+    "JHN": ""
+  },
+  {
+    "e": "Sanidad del siervo del centurión",
+    "MAT": "MAT.8.5",
+    "MRK": "",
+    "LUK": "LUK.7.1",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola del sembrador",
+    "MAT": "MAT.13.1",
+    "MRK": "MRK.4.1",
+    "LUK": "LUK.8.4",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola de la semilla de mostaza",
+    "MAT": "MAT.13.31",
+    "MRK": "MRK.4.30",
+    "LUK": "LUK.13.18",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola de la oveja perdida",
+    "MAT": "MAT.18.12",
+    "MRK": "",
+    "LUK": "LUK.15.4",
+    "JHN": ""
+  },
+  {
+    "e": "Jesús bendice a los niños",
+    "MAT": "MAT.19.13",
+    "MRK": "MRK.10.13",
+    "LUK": "LUK.18.15",
+    "JHN": ""
+  },
+  {
+    "e": "El joven rico",
+    "MAT": "MAT.19.16",
+    "MRK": "MRK.10.17",
+    "LUK": "LUK.18.18",
+    "JHN": ""
+  },
+  {
+    "e": "Sanidad de Bartimeo el ciego",
+    "MAT": "MAT.20.29",
+    "MRK": "MRK.10.46",
+    "LUK": "LUK.18.35",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola de las diez vírgenes",
+    "MAT": "MAT.25.1",
+    "MRK": "",
+    "LUK": "",
+    "JHN": ""
+  },
+  {
+    "e": "Parábola de los talentos",
+    "MAT": "MAT.25.14",
+    "MRK": "",
+    "LUK": "LUK.19.11",
+    "JHN": ""
+  },
+  {
+    "e": "La unción en Betania",
+    "MAT": "MAT.26.6",
+    "MRK": "MRK.14.3",
+    "LUK": "",
+    "JHN": "JHN.12.1"
+  },
+  {
+    "e": "Negación de Pedro",
+    "MAT": "MAT.26.69",
+    "MRK": "MRK.14.66",
+    "LUK": "LUK.22.54",
+    "JHN": "JHN.18.15"
+  }
+]

@@ -1,0 +1,663 @@
+[
+  {
+    "n": "Jerusalén",
+    "m": "Jerusalén",
+    "lat": 31.7767,
+    "lon": 35.2345,
+    "r": "Judea",
+    "d": "Ciudad santa, sede del templo y escenario central de la muerte y resurrección de Jesús.",
+    "c": [
+      "2SA.5.7",
+      "PSA.122.1",
+      "MAT.21.10"
+    ]
+  },
+  {
+    "n": "Belén",
+    "m": "Belén",
+    "lat": 31.7054,
+    "lon": 35.2024,
+    "r": "Judea",
+    "d": "Ciudad de David y lugar donde nació Jesús en cumplimiento de la profecía.",
+    "c": [
+      "MIC.5.2",
+      "LUK.2.4",
+      "MAT.2.1"
+    ]
+  },
+  {
+    "n": "Nazaret",
+    "m": "Nazaret",
+    "lat": 32.6996,
+    "lon": 35.3035,
+    "r": "Galilea",
+    "d": "Aldea donde Jesús pasó su infancia y juventud junto a José y María.",
+    "c": [
+      "LUK.1.26",
+      "LUK.2.39",
+      "JHN.1.46"
+    ]
+  },
+  {
+    "n": "Capernaum",
+    "m": "Kfar Nahum (ruinas)",
+    "lat": 32.8803,
+    "lon": 35.575,
+    "r": "Galilea",
+    "d": "Base principal del ministerio público de Jesús junto al mar de Galilea.",
+    "c": [
+      "MAT.4.13",
+      "MRK.2.1",
+      "JHN.6.59"
+    ]
+  },
+  {
+    "n": "Jericó",
+    "m": "Jericó",
+    "lat": 31.8667,
+    "lon": 35.45,
+    "r": "Valle del Jordán",
+    "d": "Una de las ciudades más antiguas del mundo, clave en la entrada a Canaán y en varios milagros de Jesús.",
+    "c": [
+      "JOS.6.2",
+      "LUK.10.30",
+      "LUK.19.1"
+    ]
+  },
+  {
+    "n": "Hebrón",
+    "m": "Hebrón",
+    "lat": 31.5326,
+    "lon": 35.0998,
+    "r": "Judea",
+    "d": "Antiguo hogar de los patriarcas y primera capital del reinado de David.",
+    "c": [
+      "GEN.13.18",
+      "2SA.2.1",
+      "JOS.14.13"
+    ]
+  },
+  {
+    "n": "Betania",
+    "m": "Al-Eizariya",
+    "lat": 31.7711,
+    "lon": 35.2611,
+    "r": "Judea",
+    "d": "Pueblo cercano a Jerusalén donde vivían Lázaro, Marta y María.",
+    "c": [
+      "JHN.11.1",
+      "LUK.10.38",
+      "LUK.24.50"
+    ]
+  },
+  {
+    "n": "Samaria",
+    "m": "Sebastia",
+    "lat": 32.2764,
+    "lon": 35.1917,
+    "r": "Samaria",
+    "d": "Capital del reino del norte de Israel; Jesús rompió barreras culturales allí.",
+    "c": [
+      "1KI.16.24",
+      "JHN.4.4",
+      "ACT.8.5"
+    ]
+  },
+  {
+    "n": "Cesarea Marítima",
+    "m": "Cesarea (Israel)",
+    "lat": 32.5,
+    "lon": 34.892,
+    "r": "Costa de Judea",
+    "d": "Puerto romano donde se bautizó Cornelio y donde Pablo permaneció preso dos años.",
+    "c": [
+      "ACT.10.1",
+      "ACT.23.33",
+      "ACT.26.1"
+    ]
+  },
+  {
+    "n": "Jope",
+    "m": "Jaffa (Tel Aviv)",
+    "lat": 32.0543,
+    "lon": 34.7516,
+    "r": "Costa de Judea",
+    "d": "Puerto antiguo ligado a la historia de Jonás y a la visión de Pedro en Hechos.",
+    "c": [
+      "JON.1.3",
+      "ACT.9.36",
+      "ACT.10.9"
+    ]
+  },
+  {
+    "n": "Beerseba",
+    "m": "Beerseba",
+    "lat": 31.2518,
+    "lon": 34.7913,
+    "r": "Néguev",
+    "d": "Ciudad del sur ligada a Abraham, Isaac y Jacob; marcaba el límite tradicional de Israel.",
+    "c": [
+      "GEN.21.31",
+      "JDG.20.1",
+      "GEN.46.1"
+    ]
+  },
+  {
+    "n": "Egipto (Gosén)",
+    "m": "Delta del Nilo (Egipto)",
+    "lat": 30.8,
+    "lon": 31.4,
+    "r": "Egipto",
+    "d": "Tierra donde vivió la familia de Jacob por cuatro siglos antes del éxodo.",
+    "c": [
+      "GEN.45.10",
+      "EXO.12.40",
+      "MAT.2.13"
+    ]
+  },
+  {
+    "n": "Monte Sinaí",
+    "m": "Península del Sinaí",
+    "lat": 28.5392,
+    "lon": 33.975,
+    "r": "Sinaí",
+    "d": "Lugar donde Dios entregó los Diez Mandamientos y estableció el pacto con Israel.",
+    "c": [
+      "EXO.19.20",
+      "EXO.20.1",
+      "1KI.19.8"
+    ]
+  },
+  {
+    "n": "Tiro",
+    "m": "Tiro (Líbano)",
+    "lat": 33.2704,
+    "lon": 35.2038,
+    "r": "Fenicia",
+    "d": "Antiguo puerto comercial fenicio mencionado por profetas y visitado por Jesús.",
+    "c": [
+      "1KI.5.1",
+      "MRK.7.24",
+      "EZK.26.2"
+    ]
+  },
+  {
+    "n": "Damasco",
+    "m": "Damasco (Siria)",
+    "lat": 33.5138,
+    "lon": 36.2765,
+    "r": "Siria",
+    "d": "Ciudad clave donde Saulo de Tarso tuvo su encuentro con Jesús resucitado.",
+    "c": [
+      "ACT.9.3",
+      "GEN.14.15",
+      "2CO.11.32"
+    ]
+  },
+  {
+    "n": "Antioquía de Siria",
+    "m": "Antakya (Turquía)",
+    "lat": 36.2021,
+    "lon": 36.1604,
+    "r": "Siria",
+    "d": "Centro misionero de la iglesia primitiva donde por primera vez fueron llamados cristianos.",
+    "c": [
+      "ACT.11.26",
+      "ACT.13.1",
+      "GAL.2.11"
+    ]
+  },
+  {
+    "n": "Tarso",
+    "m": "Tarso (Turquía)",
+    "lat": 36.9167,
+    "lon": 34.895,
+    "r": "Cilicia",
+    "d": "Ciudad culta y comercial donde nació el apóstol Pablo.",
+    "c": [
+      "ACT.9.11",
+      "ACT.21.39",
+      "ACT.22.3"
+    ]
+  },
+  {
+    "n": "Éfeso",
+    "m": "Selçuk (Turquía)",
+    "lat": 37.941,
+    "lon": 27.342,
+    "r": "Asia Menor",
+    "d": "Metrópoli clave del ministerio de Pablo y una de las siete iglesias de Apocalipsis.",
+    "c": [
+      "ACT.19.1",
+      "EPH.1.1",
+      "REV.2.1"
+    ]
+  },
+  {
+    "n": "Corinto",
+    "m": "Corinto (Grecia)",
+    "lat": 37.906,
+    "lon": 22.88,
+    "r": "Acaya",
+    "d": "Puerto cosmopolita griego donde Pablo fundó una iglesia activa pero desafiante.",
+    "c": [
+      "ACT.18.1",
+      "1CO.1.2",
+      "2CO.1.1"
+    ]
+  },
+  {
+    "n": "Atenas",
+    "m": "Atenas (Grecia)",
+    "lat": 37.9715,
+    "lon": 23.7257,
+    "r": "Acaya",
+    "d": "Centro filosófico griego donde Pablo predicó en el Areópago sobre el Dios no conocido.",
+    "c": [
+      "ACT.17.16",
+      "ACT.17.22",
+      "1TH.3.1"
+    ]
+  },
+  {
+    "n": "Filipos",
+    "m": "Filipos (Grecia)",
+    "lat": 41.013,
+    "lon": 24.286,
+    "r": "Macedonia",
+    "d": "Primera ciudad europea donde Pablo predicó el evangelio y donde nació la iglesia de Lidia.",
+    "c": [
+      "ACT.16.12",
+      "PHP.1.1",
+      "PHP.4.15"
+    ]
+  },
+  {
+    "n": "Tesalónica",
+    "m": "Salónica (Grecia)",
+    "lat": 40.6401,
+    "lon": 22.9444,
+    "r": "Macedonia",
+    "d": "Puerto importante de Macedonia con una iglesia recordada por su fe y esperanza.",
+    "c": [
+      "ACT.17.1",
+      "1TH.1.1",
+      "2TH.1.1"
+    ]
+  },
+  {
+    "n": "Colosas",
+    "m": "Honaz (Turquía)",
+    "lat": 37.7867,
+    "lon": 29.2614,
+    "r": "Asia Menor",
+    "d": "Ciudad del valle del Lico a la que Pablo escribió destacando la supremacía de Cristo.",
+    "c": [
+      "COL.1.2",
+      "PHM.1.1",
+      "COL.2.9"
+    ]
+  },
+  {
+    "n": "Patmos",
+    "m": "Patmos (Grecia)",
+    "lat": 37.308,
+    "lon": 26.547,
+    "r": "Mar Egeo",
+    "d": "Isla donde el apóstol Juan fue desterrado y recibió las visiones de Apocalipsis.",
+    "c": [
+      "REV.1.9",
+      "REV.1.11",
+      "REV.4.1"
+    ]
+  },
+  {
+    "n": "Creta",
+    "m": "Creta (Grecia)",
+    "lat": 35.2401,
+    "lon": 24.8093,
+    "r": "Mediterráneo",
+    "d": "Isla donde Pablo dejó a Tito para organizar y afirmar las iglesias locales.",
+    "c": [
+      "TIT.1.5",
+      "ACT.27.7",
+      "ACT.2.11"
+    ]
+  },
+  {
+    "n": "Chipre",
+    "m": "Chipre",
+    "lat": 35.1264,
+    "lon": 33.4299,
+    "r": "Mediterráneo",
+    "d": "Tierra natal de Bernabé y primera parada del primer viaje misionero de Pablo.",
+    "c": [
+      "ACT.4.36",
+      "ACT.13.4",
+      "ACT.15.39"
+    ]
+  },
+  {
+    "n": "Malta",
+    "m": "Malta",
+    "lat": 35.9375,
+    "lon": 14.3754,
+    "r": "Mediterráneo",
+    "d": "Isla donde naufragó Pablo camino a Roma y recibió hospitalidad de sus habitantes.",
+    "c": [
+      "ACT.28.1",
+      "ACT.28.7",
+      "ACT.27.44"
+    ]
+  },
+  {
+    "n": "Roma",
+    "m": "Roma (Italia)",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "r": "Italia",
+    "d": "Capital del imperio adonde llegó el evangelio cumpliendo el rumbo de Hechos.",
+    "c": [
+      "ACT.28.14",
+      "ROM.1.7",
+      "2TI.1.17"
+    ]
+  },
+  {
+    "n": "Babilonia",
+    "m": "Hilla (Irak)",
+    "lat": 32.5364,
+    "lon": 44.4208,
+    "r": "Mesopotamia",
+    "d": "Gran imperio donde fue llevado cautivo Judá durante setenta años.",
+    "c": [
+      "2KI.25.1",
+      "DAN.1.1",
+      "PSA.137.1"
+    ]
+  },
+  {
+    "n": "Nínive",
+    "m": "Mosul (Irak)",
+    "lat": 36.3594,
+    "lon": 43.1528,
+    "r": "Asiria",
+    "d": "Capital asiria que se arrepintió ante la predicación del profeta Jonás.",
+    "c": [
+      "JON.1.2",
+      "JON.3.5",
+      "NAM.1.1"
+    ]
+  },
+  {
+    "n": "Ur de los caldeos",
+    "m": "Tell el-Muqayyar (Irak)",
+    "lat": 30.9628,
+    "lon": 46.1031,
+    "r": "Mesopotamia",
+    "d": "Ciudad de origen de Abraham antes de salir en fe hacia la tierra prometida.",
+    "c": [
+      "GEN.11.31",
+      "GEN.15.7",
+      "ACT.7.2"
+    ]
+  },
+  {
+    "n": "Harán",
+    "m": "Harran (Turquía)",
+    "lat": 36.8667,
+    "lon": 39.0333,
+    "r": "Mesopotamia",
+    "d": "Ciudad donde se detuvo la familia de Abraham y donde Jacob sirvió por sus esposas.",
+    "c": [
+      "GEN.11.31",
+      "GEN.12.4",
+      "GEN.29.4"
+    ]
+  },
+  {
+    "n": "Berea",
+    "m": "Veria (Grecia)",
+    "lat": 40.5244,
+    "lon": 22.2024,
+    "r": "Macedonia",
+    "d": "Sus habitantes fueron elogiados por examinar cada día las Escrituras.",
+    "c": [
+      "ACT.17.10",
+      "ACT.17.11",
+      "ACT.20.4"
+    ]
+  },
+  {
+    "n": "Esmirna",
+    "m": "Izmir (Turquía)",
+    "lat": 38.4237,
+    "lon": 27.1428,
+    "r": "Asia Menor",
+    "d": "Iglesia fiel en medio de la pobreza y la persecución mencionada en Apocalipsis.",
+    "c": [
+      "REV.2.8",
+      "REV.2.10",
+      "REV.1.11"
+    ]
+  },
+  {
+    "n": "Pérgamo",
+    "m": "Bergama (Turquía)",
+    "lat": 39.12,
+    "lon": 27.184,
+    "r": "Asia Menor",
+    "d": "Ciudad de gran culto imperial llamada a mantenerse firme en la verdad.",
+    "c": [
+      "REV.2.12",
+      "REV.2.13",
+      "REV.1.11"
+    ]
+  },
+  {
+    "n": "Laodicea",
+    "m": "Denizli (Turquía)",
+    "lat": 37.8358,
+    "lon": 29.1072,
+    "r": "Asia Menor",
+    "d": "Ciudad próspera pero reprendida en Apocalipsis por su tibieza espiritual.",
+    "c": [
+      "REV.3.14",
+      "COL.4.16",
+      "REV.3.20"
+    ]
+  },
+  {
+    "n": "Susa",
+    "m": "Shush (Irán)",
+    "lat": 32.1942,
+    "lon": 48.2436,
+    "r": "Persia",
+    "d": "Capital persa escenario de los libros de Ester, Nehemías y parte de Daniel.",
+    "c": [
+      "EST.1.2",
+      "NEH.1.1",
+      "DAN.8.2"
+    ]
+  },
+  {
+    "n": "Betel",
+    "m": "Beitin",
+    "lat": 31.9297,
+    "lon": 35.2211,
+    "r": "Efraín",
+    "d": "Lugar donde Jacob tuvo el sueño de la escalera al cielo y confirmó el pacto con Dios.",
+    "c": [
+      "GEN.28.19",
+      "GEN.35.7"
+    ]
+  },
+  {
+    "n": "Siquem",
+    "m": "Nablus",
+    "lat": 32.2136,
+    "lon": 35.2819,
+    "r": "Samaria",
+    "d": "Valle entre los montes Ebal y Gerizim donde Abraham levantó un altar y Josué renovó el pacto.",
+    "c": [
+      "GEN.12.6",
+      "JOS.24.1"
+    ]
+  },
+  {
+    "n": "Silo",
+    "m": "Khirbet Seilun",
+    "lat": 32.0558,
+    "lon": 35.2896,
+    "r": "Efraín",
+    "d": "Sede del tabernáculo durante los Jueces y lugar donde sirvió el joven Samuel.",
+    "c": [
+      "JOS.18.1",
+      "1SA.1.24"
+    ]
+  },
+  {
+    "n": "Caná",
+    "m": "Kafr Kanna",
+    "lat": 32.7478,
+    "lon": 35.3391,
+    "r": "Galilea",
+    "d": "Aldea donde Jesús realizó su primer milagro convirtiendo agua en vino en una boda.",
+    "c": [
+      "JHN.2.1",
+      "JHN.4.46"
+    ]
+  },
+  {
+    "n": "Emaús",
+    "m": "Emaús",
+    "lat": 31.8397,
+    "lon": 34.9906,
+    "r": "Judea",
+    "d": "Aldea a la que caminaban dos discípulos el día de la resurrección cuando Jesús se les reveló al partir el pan.",
+    "c": [
+      "LUK.24.13",
+      "LUK.24.30"
+    ]
+  },
+  {
+    "n": "Betsaida",
+    "m": "Et-Tell",
+    "lat": 32.9096,
+    "lon": 35.6305,
+    "r": "Galilea",
+    "d": "Ciudad pesquera al norte del mar de Galilea, hogar de Pedro, Andrés y Felipe.",
+    "c": [
+      "JHN.1.44",
+      "MRK.8.22"
+    ]
+  },
+  {
+    "n": "Magdala",
+    "m": "Migdal",
+    "lat": 32.8286,
+    "lon": 35.5161,
+    "r": "Galilea",
+    "d": "Poblado a orillas del mar de Galilea, lugar de origen de María Magdalena.",
+    "c": [
+      "MAT.15.39",
+      "LUK.8.2"
+    ]
+  },
+  {
+    "n": "Tiberias",
+    "m": "Tiberíades",
+    "lat": 32.794,
+    "lon": 35.5312,
+    "r": "Galilea",
+    "d": "Ciudad fundada junto al lago de Galilea que dio uno de sus nombres al mar.",
+    "c": [
+      "JHN.6.1",
+      "JHN.21.1"
+    ]
+  },
+  {
+    "n": "Cesarea de Filipo",
+    "m": "Banias",
+    "lat": 33.2481,
+    "lon": 35.6941,
+    "r": "Alta Galilea",
+    "d": "Región al pie del monte Hermón donde Pedro confesó que Jesús es el Cristo.",
+    "c": [
+      "MAT.16.13",
+      "MRK.8.27"
+    ]
+  },
+  {
+    "n": "Sidón",
+    "m": "Sidón",
+    "lat": 33.5571,
+    "lon": 35.3729,
+    "r": "Fenicia",
+    "d": "Antiguo puerto mediterráneo al norte de Tiro mencionado en el ministerio de Elías y de Jesús.",
+    "c": [
+      "1KI.17.9",
+      "MAT.15.21"
+    ]
+  },
+  {
+    "n": "Listra",
+    "m": "Hatunsaray",
+    "lat": 37.575,
+    "lon": 32.4567,
+    "r": "Licaonia",
+    "d": "Ciudad visitada por Pablo en su primer viaje misionero y hogar de Timoteo.",
+    "c": [
+      "ACT.14.8",
+      "ACT.16.1"
+    ]
+  },
+  {
+    "n": "Derbe",
+    "m": "Kerti Hüyük",
+    "lat": 37.3389,
+    "lon": 33.36,
+    "r": "Licaonia",
+    "d": "Ciudad del interior de Asia Menor donde Pablo y Bernabé anunciaron el evangelio y formaron discípulos.",
+    "c": [
+      "ACT.14.20",
+      "ACT.16.1"
+    ]
+  },
+  {
+    "n": "Iconio",
+    "m": "Konya",
+    "lat": 37.8746,
+    "lon": 32.4932,
+    "r": "Galacia",
+    "d": "Centro comercial importante donde Pablo predicó en sus tres viajes misioneros.",
+    "c": [
+      "ACT.14.1",
+      "2TI.3.11"
+    ]
+  },
+  {
+    "n": "Troas",
+    "m": "Eski Stambul",
+    "lat": 39.7544,
+    "lon": 26.1508,
+    "r": "Misia",
+    "d": "Puerto del mar Egeo donde Pablo recibió la visión del varón macedonio llamándolo a Europa.",
+    "c": [
+      "ACT.16.8",
+      "ACT.20.6"
+    ]
+  },
+  {
+    "n": "Tiatira",
+    "m": "Akhisar",
+    "lat": 38.9186,
+    "lon": 27.84,
+    "r": "Asia Menor",
+    "d": "Ciudad famosa por sus tintes de púrpura (origen de Lidia) y una de las siete iglesias de Apocalipsis.",
+    "c": [
+      "ACT.16.14",
+      "REV.2.18"
+    ]
+  }
+]

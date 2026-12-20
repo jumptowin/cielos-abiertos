@@ -1,0 +1,497 @@
+[
+  {
+    "f": "Orígenes",
+    "e": "Creación y caída",
+    "t": "La creación de los cielos y la tierra",
+    "d": "Dios crea el universo, da forma a la vida y coloca al ser humano como su imagen y administrador en el jardín del Edén.",
+    "l": "Génesis 1 a 2",
+    "c": "GEN.1.1",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Orígenes",
+    "e": "Creación y caída",
+    "t": "Entrada del pecado y primera promesa",
+    "d": "La desobediencia rompe la relación con Dios, pero nace la promesa de redención futura.",
+    "l": "Génesis 3",
+    "c": "GEN.3.15",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Orígenes",
+    "e": "Creación y caída",
+    "t": "El diluvio y el pacto con Noé",
+    "d": "En medio del juicio, Dios preserva la vida y sella un pacto de misericordia con toda la creación.",
+    "l": "Génesis 6 a 9",
+    "c": "GEN.9.13",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "2091 a.C.",
+    "e": "Patriarcas",
+    "t": "Llamado de Abraham",
+    "d": "Abraham sale de Ur y Harán por fe hacia Canaán con la promesa de bendecir a todas las familias de la tierra.",
+    "l": "Génesis 12",
+    "c": "GEN.12.1",
+    "color": "#34d399"
+  },
+  {
+    "f": "2066 a.C.",
+    "e": "Patriarcas",
+    "t": "Isaac y Jacob",
+    "d": "La promesa pasa a la siguiente generación; Jacob recibe el nombre de Israel y es padre de las doce tribus.",
+    "l": "Génesis 21 a 35",
+    "c": "GEN.32.28",
+    "color": "#34d399"
+  },
+  {
+    "f": "1885 a.C.",
+    "e": "Patriarcas",
+    "t": "José en Egipto",
+    "d": "Lo que sus hermanos pensaron para mal, Dios lo usa para salvar a la familia del hambre y preservar el linaje.",
+    "l": "Génesis 37 a 50",
+    "c": "GEN.50.20",
+    "color": "#34d399"
+  },
+  {
+    "f": "1446 a.C.",
+    "e": "Éxodo y Conquista",
+    "t": "Liberación de Egipto",
+    "d": "Dios oye el clamor de su pueblo, instituye la Pascua y abre camino en el Mar Rojo bajo el liderazgo de Moisés.",
+    "l": "Éxodo 1 a 15",
+    "c": "EXO.12.13",
+    "color": "#fbbf24"
+  },
+  {
+    "f": "1446 a.C.",
+    "e": "Éxodo y Conquista",
+    "t": "Pacto en el Sinaí y Tabernáculo",
+    "d": "Israel recibe la Ley y construye el santuario donde Dios habita en medio de su pueblo.",
+    "l": "Éxodo 19 a 40",
+    "c": "EXO.20.1",
+    "color": "#fbbf24"
+  },
+  {
+    "f": "1406 a.C.",
+    "e": "Éxodo y Conquista",
+    "t": "Entrada a la tierra prometida",
+    "d": "Josué guía al pueblo al otro lado del Jordán y la tierra se reparte entre las tribus.",
+    "l": "Josué 1 a 24",
+    "c": "JOS.1.9",
+    "color": "#fbbf24"
+  },
+  {
+    "f": "1375 a.C.",
+    "e": "Jueces",
+    "t": "Ciclos de los Jueces",
+    "d": "Una época sin rey marcada por caídas, clamor y liberadores como Débora, Gedeón y Sansón.",
+    "l": "Jueces y Rut",
+    "c": "JDG.2.16",
+    "color": "#a78bfa"
+  },
+  {
+    "f": "1050 a.C.",
+    "e": "Reino Unido",
+    "t": "Samuel y el primer rey Saúl",
+    "d": "Israel pide un rey como las otras naciones; Samuel unge a Saúl en un tiempo de transición.",
+    "l": "1 Samuel 1 a 15",
+    "c": "1SA.16.7",
+    "color": "#f472b6"
+  },
+  {
+    "f": "1010 a.C.",
+    "e": "Reino Unido",
+    "t": "Reinado de David y pacto eterno",
+    "d": "David unifica el reino, establece Jerusalén y recibe la promesa de un trono eterno.",
+    "l": "2 Samuel y Salmos",
+    "c": "2SA.7.16",
+    "color": "#f472b6"
+  },
+  {
+    "f": "970 a.C.",
+    "e": "Reino Unido",
+    "t": "Salomón y el primer Templo",
+    "d": "Época de gran sabiduría, paz y esplendor arquitectónico con la dedicación del templo en Jerusalén.",
+    "l": "1 Reyes 1 a 11",
+    "c": "1KI.8.27",
+    "color": "#f472b6"
+  },
+  {
+    "f": "930 a.C.",
+    "e": "Reino Dividido",
+    "t": "División en Israel y Judá",
+    "d": "El reino se parte en dos: diez tribus en el norte (Israel) y dos en el sur (Judá).",
+    "l": "1 Reyes 12",
+    "c": "1KI.12.16",
+    "color": "#fb7185"
+  },
+  {
+    "f": "722 a.C.",
+    "e": "Reino Dividido",
+    "t": "Caída de Samaria (Asiria)",
+    "d": "El reino del norte es llevado cautivo por Asiria tras décadas de advertencias proféticas.",
+    "l": "2 Reyes 17",
+    "c": "2KI.17.6",
+    "color": "#fb7185"
+  },
+  {
+    "f": "586 a.C.",
+    "e": "Exilio y Retorno",
+    "t": "Destrucción de Jerusalén",
+    "d": "Babilonia conquista Judá, destruye el templo y lleva al pueblo al exilio por setenta años.",
+    "l": "2 Reyes 25 y Jeremías",
+    "c": "JER.29.11",
+    "color": "#f97316"
+  },
+  {
+    "f": "538 a.C.",
+    "e": "Exilio y Retorno",
+    "t": "Regreso y segundo templo",
+    "d": "Bajo el decreto de Ciro, grupos regresan con Zorobabel, Esdras y Nehemías para reconstruir templo y murallas.",
+    "l": "Esdras, Nehemías y Ester",
+    "c": "NEH.6.15",
+    "color": "#f97316"
+  },
+  {
+    "f": "430 a.C.",
+    "e": "Exilio y Retorno",
+    "t": "Últimas profecías del AT",
+    "d": "Malaquías cierra el Antiguo Testamento anunciando la venida del mensajero que preparará el camino.",
+    "l": "Malaquías 3 a 4",
+    "c": "MAL.4.2",
+    "color": "#f97316"
+  },
+  {
+    "f": "5 a.C.",
+    "e": "Vida de Jesús",
+    "t": "Nacimiento de Jesús en Belén",
+    "d": "El Verbo se hace carne y nace en humildad, cumpliendo las promesas mesiánicas.",
+    "l": "Mateo 1 a 2 y Lucas 2",
+    "c": "LUK.2.11",
+    "color": "#86d6a3"
+  },
+  {
+    "f": "27 d.C.",
+    "e": "Vida de Jesús",
+    "t": "Bautismo e inicio del ministerio",
+    "d": "Jesús comienza su predicación del reino, llama a los doce y enseña con autoridad.",
+    "l": "Mateo 3 a 4",
+    "c": "MRK.1.15",
+    "color": "#86d6a3"
+  },
+  {
+    "f": "30 d.C.",
+    "e": "Vida de Jesús",
+    "t": "Cruz y resurrección",
+    "d": "Jesús entrega su vida por el pecado del mundo y resucita al tercer día venciendo la muerte.",
+    "l": "Mateo 26 a 28",
+    "c": "JHN.19.30",
+    "color": "#86d6a3"
+  },
+  {
+    "f": "30 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Ascensión y Pentecostés",
+    "d": "El Espíritu Santo desciende sobre los discípulos y nace la iglesia con miles de creyentes.",
+    "l": "Hechos 1 a 2",
+    "c": "ACT.2.4",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "34 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Conversión de Saulo (Pablo)",
+    "d": "El perseguidor se encuentra con Jesús resucitado camino a Damasco y se vuelve apóstol a las naciones.",
+    "l": "Hechos 9",
+    "c": "ACT.9.3",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "46 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Primer viaje misionero",
+    "d": "Pablo y Bernabé llevan el evangelio por Chipre y Galacia fundando comunidades locales.",
+    "l": "Hechos 13 a 14",
+    "c": "ACT.13.2",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "49 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Segundo viaje y llegada a Europa",
+    "d": "El evangelio cruza hacia Filipos, Tesalónica, Atenas y Corinto.",
+    "l": "Hechos 16 a 18",
+    "c": "ACT.16.9",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "53 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Tercer viaje y ministerio en Éfeso",
+    "d": "Pablo afirma iglesias durante años en Asia Menor y escribe cartas clave como Romanos.",
+    "l": "Hechos 19 a 20",
+    "c": "ACT.19.10",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "60 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Llegada de Pablo a Roma",
+    "d": "Aun encadenado, Pablo anuncia el reino sin impedimento en el corazón del imperio.",
+    "l": "Hechos 28",
+    "c": "ACT.28.31",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "95 d.C.",
+    "e": "Iglesia Primitiva",
+    "t": "Revelación en Patmos",
+    "d": "Juan recibe el Apocalipsis: Cristo reina sobre la historia y promete cielos nuevos y tierra nueva.",
+    "l": "Apocalipsis 1 a 22",
+    "c": "REV.21.4",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "Orígenes",
+    "e": "Creación y caída",
+    "t": "La torre de Babel",
+    "d": "La humanidad intenta hacerse un nombre sin Dios; las lenguas se confunden y los pueblos se dispersan por la tierra.",
+    "l": "Génesis 11",
+    "c": "GEN.11.4",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Éxodo",
+    "e": "Liberación y ley",
+    "t": "La zarza ardiente",
+    "d": "Dios llama a Moisés en Horeb para liberar a Israel de la esclavitud en Egipto y revela su nombre.",
+    "l": "Éxodo 3",
+    "c": "EXO.3.2",
+    "color": "#f59e0b"
+  },
+  {
+    "f": "Éxodo",
+    "e": "Liberación y ley",
+    "t": "Construcción del tabernáculo",
+    "d": "Israel levanta el santuario portátil donde la presencia de Dios habitaría en medio de su pueblo.",
+    "l": "Éxodo 40",
+    "c": "EXO.40.34",
+    "color": "#f59e0b"
+  },
+  {
+    "f": "Conquista y jueces",
+    "e": "Tierra prometida",
+    "t": "La victoria de Gedeón",
+    "d": "Con solo 300 hombres, Gedeón derrota a Madián mostrando que el poder proviene del Señor.",
+    "l": "Jueces 7",
+    "c": "JDG.7.20",
+    "color": "#86d6a3"
+  },
+  {
+    "f": "Reino unido",
+    "e": "Monarquía",
+    "t": "Llamado del niño Samuel",
+    "d": "Dios vuelve a hablar claramente en Israel a través de Samuel, quien ungirá a los primeros reyes.",
+    "l": "1 Samuel 3",
+    "c": "1SA.3.10",
+    "color": "#a78bfa"
+  },
+  {
+    "f": "Reinos divididos",
+    "e": "Profetas",
+    "t": "Ministerio de Isaías",
+    "d": "Isaías anuncia tanto el juicio sobre el pecado como las profecías más claras sobre el Siervo sufriente y el Mesías.",
+    "l": "Isaías 6",
+    "c": "ISA.6.8",
+    "color": "#fb923c"
+  },
+  {
+    "f": "Exilio y retorno",
+    "e": "Destierro",
+    "t": "Daniel en el foso de los leones",
+    "d": "Fiel a la oración aun bajo decreto mortal, Daniel es librado milagrosamente y glorifica al Dios vivo.",
+    "l": "Daniel 6",
+    "c": "DAN.6.22",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "Exilio y retorno",
+    "e": "Reconstrucción",
+    "t": "Muros de Jerusalén reconstruidos",
+    "d": "Bajo el liderazgo de Nehemías, el pueblo restaura la seguridad y la vida comunitaria en Jerusalén.",
+    "l": "Nehemías 6",
+    "c": "NEH.6.15",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Expansión",
+    "t": "Pentecostés",
+    "d": "El Espíritu Santo desciende sobre los discípulos y comienza la proclamación abierta del evangelio.",
+    "l": "Hechos 2",
+    "c": "ACT.2.4",
+    "color": "#f472b6"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Expansión",
+    "t": "Conversión de Saulo",
+    "d": "En el camino a Damasco, Jesús resucitado se encuentra con Saulo y lo llama a predicar a las naciones.",
+    "l": "Hechos 9",
+    "c": "ACT.9.3",
+    "color": "#f472b6"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Expansión",
+    "t": "Concilio de Jerusalén",
+    "d": "Los apóstoles confirman que la salvación es por gracia mediante la fe, abriendo la puerta a todos los pueblos.",
+    "l": "Hechos 15",
+    "c": "ACT.15.11",
+    "color": "#f472b6"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Esperanza final",
+    "t": "Visión de Apocalipsis en Patmos",
+    "d": "Juan recibe la revelación de la victoria final del Cordero y de los cielos nuevos y tierra nueva.",
+    "l": "Apocalipsis 21",
+    "c": "REV.21.1",
+    "color": "#fbbf24"
+  },
+  {
+    "f": "Patriarcas",
+    "e": "Pacto con Abraham",
+    "t": "Promesa de las estrellas a Abraham",
+    "d": "Dios promete descendencia numerosa y bendición para todas las familias de la tierra.",
+    "l": "Génesis 15",
+    "c": "GEN.15.5",
+    "color": "#f59e0b"
+  },
+  {
+    "f": "Patriarcas",
+    "e": "Prueba de fe",
+    "t": "Ofrenda de Isaac en el monte Moriah",
+    "d": "Abraham obedece con fe y Dios provee un carnero como sustituto.",
+    "l": "Génesis 22",
+    "c": "GEN.22.13",
+    "color": "#f59e0b"
+  },
+  {
+    "f": "Patriarcas",
+    "e": "Transformación",
+    "t": "Jacob recibe el nombre Israel en Peniel",
+    "d": "Tras luchar toda la noche, Jacob es bendecido y su nombre pasa a ser Israel.",
+    "l": "Génesis 32",
+    "c": "GEN.32.28",
+    "color": "#f59e0b"
+  },
+  {
+    "f": "Éxodo",
+    "e": "Liberación",
+    "t": "Las diez plagas y la primera Pascua",
+    "d": "Dios muestra su poder sobre Egipto e instituye la Pascua como recuerdo de redención.",
+    "l": "Éxodo 7 a 12",
+    "c": "EXO.12.13",
+    "color": "#10b981"
+  },
+  {
+    "f": "Éxodo",
+    "e": "Liberación",
+    "t": "Cruce del Mar Rojo",
+    "d": "Dios abre un camino en medio del mar para rescatar a su pueblo del ejército egipcio.",
+    "l": "Éxodo 14",
+    "c": "EXO.14.21",
+    "color": "#10b981"
+  },
+  {
+    "f": "Conquista",
+    "e": "Tierra prometida",
+    "t": "Caída de los muros de Jericó",
+    "d": "Israel rodea la ciudad según la instrucción de Dios y Jericó cae sin armas de asedio.",
+    "l": "Josué 6",
+    "c": "JOS.6.20",
+    "color": "#34d399"
+  },
+  {
+    "f": "Jueces",
+    "e": "Redención",
+    "t": "Historia de Rut y Booz en Belén",
+    "d": "Fidelidad familiar y redención que integran a Rut al linaje del rey David.",
+    "l": "Rut 1 a 4",
+    "c": "RUT.4.14",
+    "color": "#a78bfa"
+  },
+  {
+    "f": "Reino dividido",
+    "e": "Profetas",
+    "t": "Elías en el monte Carmelo",
+    "d": "Elías desafía a los profetas de Baal y Dios responde enviando fuego sobre el altar.",
+    "l": "1 Reyes 18",
+    "c": "1KI.18.38",
+    "color": "#fb7185"
+  },
+  {
+    "f": "Restauración",
+    "e": "Retorno",
+    "t": "Esdras lee la Ley al pueblo reunido",
+    "d": "Tras regresar del exilio, el pueblo escucha la Palabra y renueva su compromiso.",
+    "l": "Nehemías 8",
+    "c": "NEH.8.3",
+    "color": "#38bdf8"
+  },
+  {
+    "f": "Evangelios",
+    "e": "Anuncio",
+    "t": "Anunciación del ángel Gabriel a María",
+    "d": "Gabriel anuncia en Nazaret el nacimiento de Jesús, el Hijo del Altísimo.",
+    "l": "Lucas 1",
+    "c": "LUK.1.31",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Evangelios",
+    "e": "Ministerio",
+    "t": "Primer milagro en las bodas de Caná",
+    "d": "Jesús transforma agua en vino y manifiesta su gloria ante sus primeros discípulos.",
+    "l": "Juan 2",
+    "c": "JHN.2.11",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Evangelios",
+    "e": "Enseñanza",
+    "t": "Mensaje del Monte y las Bienaventuranzas",
+    "d": "Jesús presenta los valores del Reino de Dios en su discurso más conocido.",
+    "l": "Mateo 5 a 7",
+    "c": "MAT.5.3",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Evangelios",
+    "e": "Pasión",
+    "t": "La Última Cena y el nuevo pacto",
+    "d": "Jesús comparte el pan y la copa con sus discípulos la noche previa a la cruz.",
+    "l": "Lucas 22",
+    "c": "LUK.22.19",
+    "color": "#60a5fa"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Expansión",
+    "t": "Martirio de Esteban",
+    "d": "Esteban muere perdonando a sus acusadores y la iglesia se dispersa anunciando el evangelio.",
+    "l": "Hechos 7",
+    "c": "ACT.7.59",
+    "color": "#f472b6"
+  },
+  {
+    "f": "Iglesia primitiva",
+    "e": "Expansión",
+    "t": "Pedro en casa de Cornelio",
+    "d": "El evangelio llega abiertamente a los gentiles confirmando la obra universal de Dios.",
+    "l": "Hechos 10",
+    "c": "ACT.10.34",
+    "color": "#f472b6"
+  }
+]

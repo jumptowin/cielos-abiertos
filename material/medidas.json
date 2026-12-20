@@ -1,0 +1,372 @@
+{
+  "longitud": [
+    {
+      "n": "Dedo (etsba)",
+      "f": 0.0185,
+      "u": "m",
+      "d": "Ancho de un dedo pulgar, la medida más chica usada en construcción."
+    },
+    {
+      "n": "Palmo menor (tefaj)",
+      "f": 0.074,
+      "u": "m",
+      "d": "Ancho de cuatro dedos juntos (aprox. 7,4 cm)."
+    },
+    {
+      "n": "Palmo mayor (zeret)",
+      "f": 0.22,
+      "u": "m",
+      "d": "Distancia del pulgar al meñique con la mano abierta (aprox. 22 cm)."
+    },
+    {
+      "n": "Codo común (ammah)",
+      "f": 0.445,
+      "u": "m",
+      "d": "Del codo a la punta de los dedos; base del arca de Noé y el tabernáculo."
+    },
+    {
+      "n": "Codo real",
+      "f": 0.52,
+      "u": "m",
+      "d": "Un codo común más un palmo menor, usado en Ezequiel y palacios reales."
+    },
+    {
+      "n": "Braza (orgyia)",
+      "f": 1.85,
+      "u": "m",
+      "d": "Envergadura de ambos brazos abiertos; usada por marineros en Hechos 27."
+    },
+    {
+      "n": "Caña (qaneh)",
+      "f": 2.7,
+      "u": "m",
+      "d": "Seis codos comunes; servía para medir edificios y terrenos."
+    },
+    {
+      "n": "Estadio (stadion)",
+      "f": 185,
+      "u": "m",
+      "d": "Distancia típica de un estadio griego; unos 185 metros."
+    },
+    {
+      "n": "Camino de un día de reposo",
+      "f": 1100,
+      "u": "m",
+      "d": "Aproximadamente 1,1 km, límite permitido en sábado en tiempos del NT."
+    },
+    {
+      "n": "Milla romana (milion)",
+      "f": 1480,
+      "u": "m",
+      "d": "Mil pasos dobles de un soldado romano; unos 1,48 kilómetros."
+    },
+    {
+      "n": "Codo del santuario",
+      "f": 0.525,
+      "u": "m",
+      "d": "Medida larga usada en la visión del templo de Ezequiel (un codo más un palmo menor)."
+    },
+    {
+      "n": "Paso romano (passus)",
+      "f": 1.48,
+      "u": "m",
+      "d": "Dos pasos normales; mil pasos formaban una milla romana."
+    },
+    {
+      "n": "Estadio olímpico",
+      "f": 185.0,
+      "u": "m",
+      "d": "Distancia estándar de las pistas griegas mencionada en los Evangelios y Apocalipsis."
+    },
+    {
+      "n": "Jornada a pie",
+      "f": 32000.0,
+      "u": "m",
+      "d": "Aproximadamente un día entero de viaje caminando en tiempos bíblicos."
+    }
+  ],
+  "peso_dinero": [
+    {
+      "n": "Lepta (blanca)",
+      "f": 0.01,
+      "u": "jornales",
+      "d": "Moneda de cobre más chica; la ofrenda de la viuda en Marcos 12."
+    },
+    {
+      "n": "Denario / Dracma",
+      "f": 1,
+      "u": "jornales",
+      "d": "Salario típico de un día entero de trabajo de un jornalero."
+    },
+    {
+      "n": "Estatero (tetradracma)",
+      "f": 4,
+      "u": "jornales",
+      "d": "Cuatro días de trabajo; moneda hallada en la boca del pez en Mateo 17."
+    },
+    {
+      "n": "Siclo de plata",
+      "f": 4,
+      "u": "jornales",
+      "d": "Aproximadamente 11,4 gramos de plata; usado en compras y rescates del AT."
+    },
+    {
+      "n": "Mina",
+      "f": 100,
+      "u": "jornales",
+      "d": "Unos 570 gramos de plata; alrededor de tres meses de trabajo."
+    },
+    {
+      "n": "Talento",
+      "f": 6000,
+      "u": "jornales",
+      "d": "Unos 34 kilogramos de metal; una fortuna enorme de unos veinte años de salario."
+    },
+    {
+      "n": "Gera",
+      "f": 0.57,
+      "u": "g",
+      "d": "La vigésima parte de un siclo (0,57 gramos)."
+    },
+    {
+      "n": "Beca",
+      "f": 5.7,
+      "u": "g",
+      "d": "Medio siclo, contribución anual de cada israelita para el santuario."
+    },
+    {
+      "n": "Asario (cuarto)",
+      "f": 0.0625,
+      "u": "jornales",
+      "d": "Pequeña moneda romana de cobre; se compraban dos gorriones por un asario."
+    },
+    {
+      "n": "Cuadrante",
+      "f": 0.0156,
+      "u": "jornales",
+      "d": "Cuarta parte de un asario, moneda mínima de uso cotidiano en Judea."
+    },
+    {
+      "n": "Dárico de oro",
+      "f": 8.4,
+      "u": "g oro",
+      "d": "Moneda persa de oro mencionada en Esdras, Nehemías y Crónicas."
+    },
+    {
+      "n": "Talento de oro",
+      "f": 34000.0,
+      "u": "g oro",
+      "d": "La mayor unidad de peso y valor empleada en el templo y en las parábolas reales."
+    },
+    {
+      "n": "Libra romana (litra)",
+      "f": 327.0,
+      "u": "g",
+      "d": "Unidad de peso usada para perfumes y especias como el nardo de Juan 12."
+    }
+  ],
+  "volumen": [
+    {
+      "n": "Log",
+      "f": 0.3,
+      "u": "L",
+      "d": "Pequeña medida líquida usada en ofrendas de aceite."
+    },
+    {
+      "n": "Cab",
+      "f": 1.2,
+      "u": "L",
+      "d": "Medida seca equivalente a un litro y cuarto de grano."
+    },
+    {
+      "n": "Omer / Gomer",
+      "f": 2.2,
+      "u": "L",
+      "d": "La porción diaria de maná por persona recogida en el desierto."
+    },
+    {
+      "n": "Hin",
+      "f": 3.6,
+      "u": "L",
+      "d": "Medida líquida para vino y aceite en el culto del templo."
+    },
+    {
+      "n": "Sea",
+      "f": 7.3,
+      "u": "L",
+      "d": "Un tercio de efa; harina amasada por Sara para los visitantes."
+    },
+    {
+      "n": "Efa / Bato",
+      "f": 22,
+      "u": "L",
+      "d": "Medida principal de unos 22 litros (efa para secos, bato para líquidos)."
+    },
+    {
+      "n": "Homer / Coro",
+      "f": 220,
+      "u": "L",
+      "d": "Diez efas o batos; carga aproximada de un asno."
+    },
+    {
+      "n": "Metreta (cántaro)",
+      "f": 39.0,
+      "u": "L",
+      "d": "Medida griega de líquidos citada en las tinajas de las bodas de Caná."
+    },
+    {
+      "n": "Modio (almud)",
+      "f": 8.75,
+      "u": "L",
+      "d": "Recipiente de grano mencionado por Jesús al hablar de la luz que no se esconde."
+    },
+    {
+      "n": "Qab (cab doble)",
+      "f": 2.4,
+      "u": "L",
+      "d": "Medida doméstica de granos y harina equivalente a dos litros largos."
+    },
+    {
+      "n": "Bato líquido",
+      "f": 22.0,
+      "u": "L",
+      "d": "Equivalente líquido del efa usado para medir aceite y vino."
+    }
+  ],
+  "calendario": [
+    {
+      "m": "Nisán (Abib)",
+      "eq": "Marzo y abril",
+      "cl": "Inicio de primavera, cosecha de cebada",
+      "f": "Pascua y Panes sin levadura"
+    },
+    {
+      "m": "Iyar (Zif)",
+      "eq": "Abril y mayo",
+      "cl": "Estación seca, calor moderado",
+      "f": "Segunda Pascua (para viajeros)"
+    },
+    {
+      "m": "Siván",
+      "eq": "Mayo y junio",
+      "cl": "Cosecha de trigo y primeros frutos",
+      "f": "Pentecostés (Shavuot)"
+    },
+    {
+      "m": "Tamuz",
+      "eq": "Junio y julio",
+      "cl": "Verano caluroso y seco",
+      "f": "Ayuno recordando la caída de murallas"
+    },
+    {
+      "m": "Av",
+      "eq": "Julio y agosto",
+      "cl": "Máximo calor, cosecha de uvas e higos",
+      "f": "Duelo por la destrucción del templo"
+    },
+    {
+      "m": "Elul",
+      "eq": "Agosto y septiembre",
+      "cl": "Fin de verano, preparación espiritual",
+      "f": "Tiempo de examen y arrepentimiento"
+    },
+    {
+      "m": "Tisri (Etanim)",
+      "eq": "Septiembre y octubre",
+      "cl": "Primeras lluvias de otoño",
+      "f": "Trompetas, Expiación y Tabernáculos"
+    },
+    {
+      "m": "Marjeshván (Bul)",
+      "eq": "Octubre y noviembre",
+      "cl": "Lluvias de siembra",
+      "f": "Tiempo agrícola de arado y siembra"
+    },
+    {
+      "m": "Quisleu",
+      "eq": "Noviembre y diciembre",
+      "cl": "Invierno frío en las montañas",
+      "f": "Fiesta de la Dedicación (Janucá)"
+    },
+    {
+      "m": "Tebet",
+      "eq": "Diciembre y enero",
+      "cl": "Invierno lluvioso y frío",
+      "f": "Ayuno del sitio de Jerusalén"
+    },
+    {
+      "m": "Sebat",
+      "eq": "Enero y febrero",
+      "cl": "Comienza la floración del almendro",
+      "f": "Año nuevo de los árboles"
+    },
+    {
+      "m": "Adar",
+      "eq": "Febrero y marzo",
+      "cl": "Lluvias tardías, primavera cercana",
+      "f": "Purim (libro de Ester)"
+    }
+  ],
+  "horas": [
+    {
+      "h": "Primera vigilia (noche)",
+      "eq": "18:00 a 22:00 (o 21:00)",
+      "d": "Al caer el sol comienza el día bíblico."
+    },
+    {
+      "h": "Segunda vigilia",
+      "eq": "21:00 a 00:00",
+      "d": "Cambio de guardia nocturna."
+    },
+    {
+      "h": "Tercera vigilia",
+      "eq": "00:00 a 03:00",
+      "d": "Medianoche, cuando canta el gallo."
+    },
+    {
+      "h": "Cuarta vigilia",
+      "eq": "03:00 a 06:00",
+      "d": "Jesús caminó sobre el mar en esta vigilia."
+    },
+    {
+      "h": "Hora primera (día)",
+      "eq": "06:00 a 07:00",
+      "d": "Amanecer y comienzo de la jornada."
+    },
+    {
+      "h": "Hora tercera",
+      "eq": "09:00",
+      "d": "Momento del derramamiento del Espíritu en Hechos 2."
+    },
+    {
+      "h": "Hora sexta",
+      "eq": "12:00 del mediodía",
+      "d": "Encuentro de Jesús con la samaritana; oscuridad en la cruz."
+    },
+    {
+      "h": "Hora novena",
+      "eq": "15:00 de la tarde",
+      "d": "Hora de la oración y muerte de Jesús en la cruz."
+    },
+    {
+      "h": "Alba (madrugada)",
+      "eq": "05:00 a 06:00",
+      "d": "Momento de transición entre la última vigilia y la salida del sol."
+    },
+    {
+      "h": "Mediodía (sexta plena)",
+      "eq": "12:00",
+      "d": "Punto más alto del sol; momento de descanso en climas cálidos."
+    },
+    {
+      "h": "Atardecer (duodécima)",
+      "eq": "17:00 a 18:00",
+      "d": "Cierre de la jornada laboral antes del comienzo del nuevo día hebreo."
+    },
+    {
+      "h": "Medianoche",
+      "eq": "00:00",
+      "d": "Límite entre la segunda y la tercera vigilia romana de la noche."
+    }
+  ]
+}
