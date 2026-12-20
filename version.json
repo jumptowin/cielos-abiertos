@@ -1,0 +1,26 @@
+{
+  "version": 137,
+  "titulo": "Cielos Abiertos v137",
+  "fecha": "20/12/2026",
+  "novedades": [
+    "Temas de vida ampliados de 16 a 24 guías",
+    "Atlas bíblico ampliado de 37 a 52 lugares",
+    "Línea de tiempo ampliada de 40 a 55 hitos",
+    "Armonía de los Evangelios ampliada de 42 a 56 episodios",
+    "Medidas y calendario ampliados en todas las categorías",
+    "Planes guiados ampliados a 10 planes y 130 lecturas",
+    "Editor de Notas con 6 tipografías reales y colores de Resaltado visibles",
+    "Sección Actualizaciones integrada en Ajustes"
+  ],
+  "archivos": [
+    "material/temas.json",
+    "material/atlas.json",
+    "material/cronologia.json",
+    "material/armonia.json",
+    "material/medidas.json",
+    "material/planes_guiados.json",
+    "estilos.css",
+    "js/app.mjs",
+    "js/tutorial-v118.mjs"
+  ]
+}
